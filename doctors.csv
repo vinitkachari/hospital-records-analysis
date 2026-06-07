@@ -1,0 +1,101 @@
+doctor_id,doctor_name,gender,department,specialization,experience_years,qualification,consultation_fee,availability,rating,hospital_join_date
+DOC0001,Dr. Betty Miller,Female,General Medicine,General Physician,13,MD,300,Mon-Sat,3.7,2001-12-10
+DOC0002,Dr. Melissa Gonzalez,Female,Endocrinology,Endocrinologist,7,MCh,500,Wed-Sun,3.8,2016-03-13
+DOC0003,Dr. Edward Lewis,Male,Dermatology,Dermatologist,26,MD,350,Mon-Sat,4.2,2004-01-06
+DOC0004,Dr. Jennifer Thompson,Female,Endocrinology,Endocrinologist,7,DM,500,Tue-Sun,4.1,2006-01-15
+DOC0005,Dr. Anthony Miller,Male,Dermatology,Dermatologist,7,DM,350,Mon-Sat,4.4,2001-02-24
+DOC0006,Dr. Barbara Miller,Female,Neurology,Neurologist,30,MCh,750,Mon-Sat,4.9,2014-10-23
+DOC0007,Dr. John Brown,Male,Cardiology,Cardiologist,12,DM,800,Wed-Sun,3.6,2009-07-17
+DOC0008,Dr. William Martinez,Male,General Medicine,General Physician,2,DM,300,Tue-Sun,3.7,2009-02-02
+DOC0009,Dr. Ryan Sanchez,Male,Cardiology,Cardiologist,15,DM,800,Tue-Sun,4.3,2018-07-04
+DOC0010,Dr. Daniel Thompson,Male,Pulmonology,Pulmonologist,5,MD,550,Mon-Sat,4.4,2009-02-26
+DOC0011,Dr. Michael Brown,Male,Neurology,Neurologist,20,MD,750,Mon-Sat,4.1,2004-08-27
+DOC0012,Dr. Deborah Thomas,Female,Pediatrics,Pediatrician,18,MBBS,400,Tue-Sun,3.8,2001-08-16
+DOC0013,Dr. Mary Jackson,Female,Cardiology,Cardiologist,23,MD,800,Wed-Sun,4.1,2018-06-11
+DOC0014,Dr. Betty Wilson,Female,Dermatology,Dermatologist,7,MD,350,Mon-Fri,4.9,2016-03-08
+DOC0015,Dr. Deborah Anderson,Female,Pediatrics,Pediatrician,21,MD,400,Tue-Sun,3.7,2015-06-06
+DOC0016,Dr. Susan Harris,Female,Pediatrics,Pediatrician,26,MS,400,Wed-Sun,4.6,2001-10-18
+DOC0017,Dr. Margaret Robinson,Female,Oncology,Oncologist,6,MCh,1200,Tue-Sun,4.9,2007-03-11
+DOC0018,Dr. Kimberly Jones,Female,Oncology,Oncologist,29,MS,1200,Wed-Sun,5.0,2018-07-14
+DOC0019,Dr. Charles Gonzalez,Male,General Medicine,General Physician,30,MD,300,Wed-Sun,4.0,2004-06-07
+DOC0020,Dr. Mary Perez,Female,Dermatology,Dermatologist,20,MD,350,Mon-Sat,4.7,2005-11-07
+DOC0021,Dr. Melissa Harris,Female,Pediatrics,Pediatrician,28,MS,400,Wed-Sun,3.5,2011-04-02
+DOC0022,Dr. James Taylor,Male,Oncology,Oncologist,12,MCh,1200,Wed-Sun,4.9,2005-12-01
+DOC0023,Dr. Sandra Moore,Female,Endocrinology,Endocrinologist,20,MD,500,Mon-Fri,5.0,2018-01-31
+DOC0024,Dr. Jennifer Jackson,Female,Cardiology,Cardiologist,5,DM,800,Tue-Sun,4.1,2012-06-30
+DOC0025,Dr. Susan Harris,Female,Orthopedics,Orthopedic Surgeon,27,DM,700,Mon-Sat,3.9,2007-05-19
+DOC0026,Dr. Ryan Jones,Male,Pulmonology,Pulmonologist,26,DM,550,Mon-Sat,4.0,2004-08-27
+DOC0027,Dr. Sandra Jackson,Female,Gastroenterology,Gastroenterologist,13,DM,600,Wed-Sun,4.5,2001-09-04
+DOC0028,Dr. Mark Taylor,Male,Cardiology,Cardiologist,9,MS,800,Wed-Sun,3.6,2014-09-11
+DOC0029,Dr. Andrew Perez,Male,Endocrinology,Endocrinologist,19,MBBS,500,Tue-Sun,4.1,2003-09-21
+DOC0030,Dr. Andrew Robinson,Male,Cardiology,Cardiologist,27,MBBS,800,Mon-Fri,4.0,2005-02-26
+DOC0031,Dr. Elizabeth Clark,Female,Pulmonology,Pulmonologist,5,DM,550,Mon-Sat,4.7,2002-08-17
+DOC0032,Dr. Elizabeth Rodriguez,Female,Oncology,Oncologist,25,MBBS,1200,Mon-Sat,4.7,2003-11-23
+DOC0033,Dr. Michelle Clark,Female,Endocrinology,Endocrinologist,7,MBBS,500,Mon-Sat,4.7,2003-05-15
+DOC0034,Dr. John Harris,Male,Endocrinology,Endocrinologist,26,MD,500,Tue-Sun,4.8,2016-01-30
+DOC0035,Dr. Joshua Martin,Male,General Medicine,General Physician,12,MS,300,Mon-Fri,4.8,2018-02-25
+DOC0036,Dr. Susan Martinez,Female,Neurology,Neurologist,9,MD,750,Wed-Sun,4.5,2011-09-10
+DOC0037,Dr. Joseph Gonzalez,Male,Orthopedics,Orthopedic Surgeon,17,MCh,700,Wed-Sun,4.6,2013-07-06
+DOC0038,Dr. Ryan Clark,Male,Neurology,Neurologist,12,DM,750,Tue-Sun,3.9,2013-03-20
+DOC0039,Dr. Andrew Gonzalez,Male,Cardiology,Cardiologist,21,MD,800,Mon-Sat,4.9,2006-05-28
+DOC0040,Dr. Karen Brown,Female,Pulmonology,Pulmonologist,29,MBBS,550,Mon-Fri,4.0,2013-08-08
+DOC0041,Dr. Sharon Hernandez,Female,Dermatology,Dermatologist,4,DM,350,Tue-Sun,4.4,2012-04-16
+DOC0042,Dr. George Perez,Male,Cardiology,Cardiologist,20,DM,800,Wed-Sun,4.3,2017-05-17
+DOC0043,Dr. David Taylor,Male,Gastroenterology,Gastroenterologist,5,MD,600,Mon-Sat,4.5,2003-09-04
+DOC0044,Dr. Anthony Smith,Male,General Medicine,General Physician,3,MD,300,Mon-Sat,4.9,2004-01-12
+DOC0045,Dr. Patricia Lewis,Female,Oncology,Oncologist,13,MCh,1200,Wed-Sun,3.7,2014-06-08
+DOC0046,Dr. Steven Gonzalez,Male,Pulmonology,Pulmonologist,6,MD,550,Mon-Sat,4.0,2002-12-18
+DOC0047,Dr. Cynthia Martin,Female,Orthopedics,Orthopedic Surgeon,25,MCh,700,Mon-Sat,3.8,2012-11-06
+DOC0048,Dr. Susan Thompson,Female,Orthopedics,Orthopedic Surgeon,29,MCh,700,Mon-Sat,4.9,2003-11-22
+DOC0049,Dr. Donald White,Male,Pediatrics,Pediatrician,13,MS,400,Mon-Sat,4.5,2015-01-29
+DOC0050,Dr. Joseph Davis,Male,Endocrinology,Endocrinologist,16,DM,500,Wed-Sun,4.3,2001-08-16
+DOC0051,Dr. Thomas Hernandez,Male,General Medicine,General Physician,23,DM,300,Mon-Sat,3.6,2014-01-30
+DOC0052,Dr. John Wilson,Male,Cardiology,Cardiologist,22,MD,800,Mon-Fri,4.5,2004-02-25
+DOC0053,Dr. Laura Robinson,Female,Oncology,Oncologist,2,MCh,1200,Tue-Sun,3.8,2008-03-05
+DOC0054,Dr. David Lopez,Male,Gastroenterology,Gastroenterologist,11,MS,600,Tue-Sun,3.8,2001-04-01
+DOC0055,Dr. Daniel Davis,Male,Neurology,Neurologist,7,DM,750,Mon-Fri,4.0,2007-02-17
+DOC0056,Dr. Jessica Moore,Female,Neurology,Neurologist,6,MBBS,750,Mon-Fri,3.8,2004-12-24
+DOC0057,Dr. Donna Rodriguez,Female,Orthopedics,Orthopedic Surgeon,2,DM,700,Mon-Fri,4.5,2001-10-25
+DOC0058,Dr. Ashley Wilson,Female,Endocrinology,Endocrinologist,26,MCh,500,Tue-Sun,4.0,2007-09-26
+DOC0059,Dr. Thomas Taylor,Male,Pediatrics,Pediatrician,6,MBBS,400,Mon-Sat,3.9,2013-12-04
+DOC0060,Dr. Thomas Lewis,Male,Oncology,Oncologist,17,MD,1200,Wed-Sun,4.5,2011-09-16
+DOC0061,Dr. Joshua White,Male,Oncology,Oncologist,6,DM,1200,Mon-Fri,4.6,2006-05-01
+DOC0062,Dr. Deborah Lewis,Female,Pulmonology,Pulmonologist,29,MS,550,Mon-Sat,4.4,2011-12-28
+DOC0063,Dr. Jacob Martinez,Male,Gastroenterology,Gastroenterologist,15,MBBS,600,Tue-Sun,4.2,2010-12-28
+DOC0064,Dr. Donna Williams,Female,Cardiology,Cardiologist,5,MCh,800,Mon-Fri,4.5,2009-03-12
+DOC0065,Dr. Anthony Lewis,Male,General Medicine,General Physician,3,MBBS,300,Mon-Fri,4.7,2004-11-21
+DOC0066,Dr. Brian Lee,Male,Orthopedics,Orthopedic Surgeon,2,DM,700,Tue-Sun,3.8,2003-01-09
+DOC0067,Dr. Elizabeth Thompson,Female,Gastroenterology,Gastroenterologist,8,MS,600,Mon-Sat,4.6,2008-08-29
+DOC0068,Dr. Robert Rodriguez,Male,Endocrinology,Endocrinologist,21,MS,500,Mon-Sat,4.6,2016-04-26
+DOC0069,Dr. John White,Male,General Medicine,General Physician,6,MS,300,Wed-Sun,4.1,2006-07-09
+DOC0070,Dr. Susan Ramirez,Female,Endocrinology,Endocrinologist,21,DM,500,Tue-Sun,4.3,2014-03-25
+DOC0071,Dr. Mark Martinez,Male,Neurology,Neurologist,14,MS,750,Mon-Sat,4.7,2005-02-26
+DOC0072,Dr. Donna Taylor,Female,Orthopedics,Orthopedic Surgeon,16,MCh,700,Wed-Sun,4.7,2012-11-06
+DOC0073,Dr. Christopher White,Male,Gastroenterology,Gastroenterologist,7,MBBS,600,Wed-Sun,3.6,2010-04-09
+DOC0074,Dr. Robert Smith,Male,Pediatrics,Pediatrician,7,MD,400,Tue-Sun,3.8,2003-04-15
+DOC0075,Dr. Amanda Martinez,Female,Neurology,Neurologist,14,MBBS,750,Mon-Fri,4.0,2018-10-13
+DOC0076,Dr. Charles Gonzalez,Male,Dermatology,Dermatologist,34,MBBS,350,Wed-Sun,4.5,2005-08-10
+DOC0077,Dr. Kimberly Martin,Female,Dermatology,Dermatologist,15,MS,350,Mon-Sat,3.6,2007-04-17
+DOC0078,Dr. Jeffrey Miller,Male,Endocrinology,Endocrinologist,29,DM,500,Mon-Sat,4.4,2012-07-02
+DOC0079,Dr. Timothy Taylor,Male,Endocrinology,Endocrinologist,21,MBBS,500,Mon-Fri,4.4,2007-09-19
+DOC0080,Dr. William Wilson,Male,Cardiology,Cardiologist,6,MCh,800,Tue-Sun,4.9,2012-07-07
+DOC0081,Dr. Rebecca Lopez,Female,Neurology,Neurologist,23,MBBS,750,Tue-Sun,3.5,2007-09-12
+DOC0082,Dr. Susan Lee,Female,Neurology,Neurologist,4,MD,750,Mon-Fri,4.2,2009-08-13
+DOC0083,Dr. Nancy Jackson,Female,Gastroenterology,Gastroenterologist,18,MBBS,600,Mon-Sat,5.0,2007-11-21
+DOC0084,Dr. Robert Rodriguez,Male,Orthopedics,Orthopedic Surgeon,2,MS,700,Wed-Sun,4.0,2005-04-24
+DOC0085,Dr. Joshua Perez,Male,Oncology,Oncologist,19,DM,1200,Mon-Sat,3.7,2018-11-14
+DOC0086,Dr. Charles Thompson,Male,Cardiology,Cardiologist,34,MCh,800,Tue-Sun,3.7,2009-03-23
+DOC0087,Dr. Thomas Martinez,Male,Gastroenterology,Gastroenterologist,26,MBBS,600,Tue-Sun,3.5,2011-01-13
+DOC0088,Dr. Donald Lee,Male,Orthopedics,Orthopedic Surgeon,33,MS,700,Mon-Sat,4.7,2000-11-06
+DOC0089,Dr. Mark Sanchez,Male,Orthopedics,Orthopedic Surgeon,24,MCh,700,Mon-Sat,4.9,2007-12-20
+DOC0090,Dr. Robert Smith,Male,Pediatrics,Pediatrician,2,DM,400,Mon-Sat,4.5,2017-02-02
+DOC0091,Dr. Ashley Lee,Female,Cardiology,Cardiologist,15,MBBS,800,Mon-Sat,3.7,2014-05-12
+DOC0092,Dr. Elizabeth Lewis,Female,Neurology,Neurologist,31,MS,750,Mon-Fri,4.7,2016-03-14
+DOC0093,Dr. Charles Johnson,Male,Cardiology,Cardiologist,17,MCh,800,Wed-Sun,4.8,2017-01-14
+DOC0094,Dr. Deborah Jones,Female,Oncology,Oncologist,24,MD,1200,Mon-Fri,4.7,2012-12-01
+DOC0095,Dr. Kimberly Clark,Female,Pediatrics,Pediatrician,28,MS,400,Mon-Sat,4.3,2010-09-25
+DOC0096,Dr. Matthew Thompson,Male,Gastroenterology,Gastroenterologist,18,MCh,600,Tue-Sun,4.2,2012-06-27
+DOC0097,Dr. Ronald Smith,Male,Oncology,Oncologist,16,MD,1200,Mon-Fri,3.7,2004-12-26
+DOC0098,Dr. Sarah Hernandez,Female,Gastroenterology,Gastroenterologist,24,DM,600,Mon-Sat,4.8,2008-05-26
+DOC0099,Dr. James Jones,Male,Endocrinology,Endocrinologist,31,DM,500,Tue-Sun,4.6,2010-10-18
+DOC0100,Dr. Melissa Lee,Female,Neurology,Neurologist,22,MCh,750,Mon-Sat,4.5,2001-01-30
